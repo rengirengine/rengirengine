@@ -5,7 +5,7 @@ I graduated from the University of Trento in 2026 with a bachelor's degree in Co
 | Project | Description | Language |
 |---|---|---|
 | [genn-sr-experiment](https://github.com/rengirengine/genn-sr-experiment) | Bachelor's thesis on the effect of receptor-neuron noise on odor discrimination in a spiking model of the honeybee antennal lobe. I specified the confirmatory test before running the 640 experimental conditions on a GPU. | Python |
-| [ald-systolic-matmul](https://github.com/rengirengine/ald-systolic-matmul) | Tiled systolic-array matrix multiplier for an iCE40 FPGA. I verified the design with self-checking testbenches and measured its timing after place and route. | VHDL |
+| [ald-systolic-matmul](https://github.com/rengirengine/ald-systolic-matmul) | Tiled systolic-array matrix multiplier for an iCE40 FPGA. I verified the design with self-checking testbenches and measured its timing after place and route. | VHDL, C |
 | [maze-generator](https://github.com/rengirengine/maze-generator) | Generator of perfect mazes, parallelized with OpenMP and MPI. I measured a speedup of 50 with 64 ranks on the university's HPC cluster. | C |
 | [my-little-environment](https://github.com/rengirengine/my-little-environment) | Indoor climate monitor based on an Arduino UNO R4 WiFi. Its readings are displayed on a web dashboard and logged to Google Sheets, with alerts sent through Telegram. | C++ |
 | [sentinel2-landcover](https://github.com/rengirengine/sentinel2-landcover) | Land-cover classifier for Sentinel-2 imagery, trained on ESA WorldCover labels and evaluated with spatial cross-validation. | Python |
